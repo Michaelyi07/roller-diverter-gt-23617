@@ -1,0 +1,34 @@
+blender --background --factory-startup --offline-mode -t 2 --python-exit-code 1 --python verify.py -- measure reference pictures
+2026-12-29T15:04:28.775432+08:00
+VERSION 5.0.0 b'a37564c4df7a' SHA256 f60459709c5c5362a1ae6f29988a75f2d190a6e4eedfda5717ae9a04b12cdfba
+00:04.203  blend            | Read blend: "reference\GT_23617.blend"
+Info: No missing files
+OFFLINE True Report Missing Files {'FINISHED'} external []
+objects 3310 meshes 134 materials 18 mesh_objects 3295 bevels 2412 lights 5 cameras 7
+Clear lane X +/-5320 Y 2295.0000762939453 3535.0000858306885 width 1240.0000095367432 obstructions []
+isolated finish changes +40% and reset [('Zinc', 0.28999999165534973, 0.0003800000122282654), ('Enamel', 0.25999999046325684, 0.0001250000059371814), ('Epoxy', 0.38999998569488525, 0.0008699999889358878)]
+61 crowns and 122 end bearings, linked drum source OK
+command 0 {'blade_face_y': 339.9999737739563, 'rod_end_y': 394.9999809265137, 'gap': 4.999995231628418, 'guide_excess': 416.00000858306885, 'barrel_y': 639.9999856948853, 'max_fixed_matrix_change': 0.0}
+command 175 {'blade_face_y': 164.99997675418854, 'rod_end_y': 219.9999839067459, 'gap': 4.999995231628418, 'guide_excess': 241.00005626678467, 'barrel_y': 639.9999856948853, 'max_fixed_matrix_change': 0.0}
+command 350 {'blade_face_y': -10.000018402934074, 'rod_end_y': 44.99998688697815, 'gap': 4.999995231628418, 'guide_excess': 66.00010395050049, 'barrel_y': 639.9999856948853, 'max_fixed_matrix_change': 0.0}
+command 0 {'blade_face_y': 339.9999737739563, 'rod_end_y': 394.9999809265137, 'gap': 4.999995231628418, 'guide_excess': 416.00000858306885, 'barrel_y': 639.9999856948853, 'max_fixed_matrix_change': 0.0}
+command -25 {'blade_face_y': 339.9999737739563, 'rod_end_y': 394.9999809265137, 'gap': 4.999995231628418, 'guide_excess': 416.00000858306885, 'barrel_y': 639.9999856948853, 'max_fixed_matrix_change': 0.0}
+command 425 {'blade_face_y': -10.000018402934074, 'rod_end_y': 44.99998688697815, 'gap': 4.999995231628418, 'guide_excess': 66.00010395050049, 'barrel_y': 639.9999856948853, 'max_fixed_matrix_change': 0.0}
+command 0 {'blade_face_y': 339.9999737739563, 'rod_end_y': 394.9999809265137, 'gap': 4.999995231628418, 'guide_excess': 416.00000858306885, 'barrel_y': 639.9999856948853, 'max_fixed_matrix_change': 0.0}
+DETECTED Blade +1 mm (6.000041961669922, 5)
+DETECTED Rod_End +1 mm (45.99997401237488, 45)
+DETECTED Drum_31 +1 mm 
+DETECTED Barrel +1 mm (640.999972820282, 640.00004529953)
+DETECTED inactive stop (-85.00003814697266, -10)
+PASS readings + injected faults; original digest unchanged
+00:25.859  render           | Saved: 'measure\A0.png'
+00:38.594  render           | Saved: 'measure\B175.png'
+00:52.328  render           | Saved: 'measure\C350.png'
+01:10.172  render           | Saved: 'measure\D0.png'
+01:29.531  render           | Saved: 'measure\Underside.png'
+01:47.000  render           | Saved: 'measure\Aisle.png'
+02:08.969  render           | Saved: 'measure\Gauge.png'
+Blender 5.0.0 (hash a37564c4df7a built 2025-11-18 11:06:54)
+
+Blender quit
+exit=0 seconds=133.22

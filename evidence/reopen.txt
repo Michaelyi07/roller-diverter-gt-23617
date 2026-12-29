@@ -1,0 +1,12 @@
+blender --background --factory-startup --offline-mode -t 2 --python-exit-code 1 --python render.py -- portShot portable 640 6 Detail
+2026-12-29T15:09:55.525231+08:00
+SHA256 cd137fd31fea1f085082214d017b49c8220a222590f06588edfc62a830c1ede1
+00:00.735  blend            | Read blend: "portable\GT_23617.blend"
+Info: No missing files
+OFFLINE True Report Missing Files {'FINISHED'} []
+RENDER Detail 640 6
+00:26.969  render           | Saved: 'portShot\Detail.png'
+Blender 5.0.0 (hash a37564c4df7a built 2025-11-18 11:06:54)
+
+Blender quit
+exit=0 seconds=27.74

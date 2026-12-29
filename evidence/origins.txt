@@ -1,0 +1,16 @@
+blender --background --factory-startup --offline-mode -t 2 --python-exit-code 1 --python cross.py -- ports portable
+2026-12-29T15:09:34.766769+08:00
+00:00.985  blend            | Read blend: "portable\GT_23617.blend"
+Info: No missing files
+SHA256 cd137fd31fea1f085082214d017b49c8220a222590f06588edfc62a830c1ede1 offline True {'FINISHED'}
+Object paths and materials checked 3310 18 metadata labels OK
+122 bearing stations: coaxial AND correctly sided; bush / drum & end lock / journal contact OK
+mm 0 Blade origin 369.9999749660492 face=origin-30 339.9999737739563 Rod_End origin=face 394.9999809265137
+mm 175 Blade origin 194.99997794628143 face=origin-30 164.99997675418854 Rod_End origin=face 219.9999839067459
+mm 350 Blade origin 19.999980926513672 face=origin-30 -10.000018402934074 Rod_End origin=face 44.99998688697815
+mm 0 Blade origin 369.9999749660492 face=origin-30 339.9999737739563 Rod_End origin=face 394.9999809265137
+all guide blocks engaged at each state, corrected console checks PASS
+Blender 5.0.0 (hash a37564c4df7a built 2025-11-18 11:06:54)
+
+Blender quit
+exit=0 seconds=5.64

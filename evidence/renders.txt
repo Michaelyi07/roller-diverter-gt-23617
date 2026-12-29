@@ -1,0 +1,16 @@
+blender --background --factory-startup --offline-mode -t 2 --python-exit-code 1 --python render.py -- shots v4 1280 6 Main Structure Detail
+2026-12-29T14:59:04.312708+08:00
+SHA256 f60459709c5c5362a1ae6f29988a75f2d190a6e4eedfda5717ae9a04b12cdfba
+00:00.719  blend            | Read blend: "v4\GT_23617.blend"
+Info: No missing files
+OFFLINE True Report Missing Files {'FINISHED'} []
+RENDER Main 1280 6
+01:28.391  render           | Saved: 'shots\Main.png'
+RENDER Structure 1280 6
+03:09.719  render           | Saved: 'shots\Structure.png'
+RENDER Detail 1280 6
+05:12.063  render           | Saved: 'shots\Detail.png'
+Blender 5.0.0 (hash a37564c4df7a built 2025-11-18 11:06:54)
+
+Blender quit
+exit=0 seconds=313.23

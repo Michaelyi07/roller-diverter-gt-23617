@@ -1,0 +1,12 @@
+blender --background --factory-startup --offline-mode -t 2 --python-exit-code 1 --python collision.py -- portBVH portable
+2026-12-29T15:09:47.963708+08:00
+00:00.719  blend            | Read blend: "portable\GT_23617.blend"
+Info: No missing files
+offline True SHA256 cd137fd31fea1f085082214d017b49c8220a222590f06588edfc62a830c1ede1 {'FINISHED'} []
+mm 0 broadphase 610 BVH intersections 0 []
+mm 175 broadphase 23 BVH intersections 0 []
+mm 350 broadphase 23 BVH intersections 0 []
+Blender 5.0.0 (hash a37564c4df7a built 2025-11-18 11:06:54)
+
+Blender quit
+exit=0 seconds=7.31

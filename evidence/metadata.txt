@@ -1,0 +1,6 @@
+Render source SHA256 f60459709c5c5362a1ae6f29988a75f2d190a6e4eedfda5717ae9a04b12cdfba
+Portable SHA256 cd137fd31fea1f085082214d017b49c8220a222590f06588edfc62a830c1ede1
+Save As Blender File / directory metadata only. Replacement //, NUL-padded. No scene changes.
+Uncompressed bytes 8457210 byte offset 158884 length 32
+prefix SHA256 6cf3adeed11adfed27c7f8ef1ab4997a158c4bb1cf529d37ed3de8af53fd4623 suffix SHA256 51cc5bb9f4ea9ff765fd00eba187fdacbdf99481261a99e16c789af225001e23
+All other uncompressed bytes identical. Absolute path and label scan clean.

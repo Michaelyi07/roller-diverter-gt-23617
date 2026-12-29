@@ -1,0 +1,65 @@
+[
+  {
+    "input_mm": 0,
+    "blade_face_y": 339.9999737739563,
+    "rod_end_y": 394.9999809265137,
+    "gap": 4.999995231628418,
+    "guide_excess": 416.00000858306885,
+    "barrel_y": 639.9999856948853,
+    "max_fixed_matrix_change": 0.0
+  },
+  {
+    "input_mm": 175,
+    "blade_face_y": 164.99997675418854,
+    "rod_end_y": 219.9999839067459,
+    "gap": 4.999995231628418,
+    "guide_excess": 241.00005626678467,
+    "barrel_y": 639.9999856948853,
+    "max_fixed_matrix_change": 0.0
+  },
+  {
+    "input_mm": 350,
+    "blade_face_y": -10.000018402934074,
+    "rod_end_y": 44.99998688697815,
+    "gap": 4.999995231628418,
+    "guide_excess": 66.00010395050049,
+    "barrel_y": 639.9999856948853,
+    "max_fixed_matrix_change": 0.0
+  },
+  {
+    "input_mm": 0,
+    "blade_face_y": 339.9999737739563,
+    "rod_end_y": 394.9999809265137,
+    "gap": 4.999995231628418,
+    "guide_excess": 416.00000858306885,
+    "barrel_y": 639.9999856948853,
+    "max_fixed_matrix_change": 0.0
+  },
+  {
+    "input_mm": -25,
+    "blade_face_y": 339.9999737739563,
+    "rod_end_y": 394.9999809265137,
+    "gap": 4.999995231628418,
+    "guide_excess": 416.00000858306885,
+    "barrel_y": 639.9999856948853,
+    "max_fixed_matrix_change": 0.0
+  },
+  {
+    "input_mm": 425,
+    "blade_face_y": -10.000018402934074,
+    "rod_end_y": 44.99998688697815,
+    "gap": 4.999995231628418,
+    "guide_excess": 66.00010395050049,
+    "barrel_y": 639.9999856948853,
+    "max_fixed_matrix_change": 0.0
+  },
+  {
+    "input_mm": 0,
+    "blade_face_y": 339.9999737739563,
+    "rod_end_y": 394.9999809265137,
+    "gap": 4.999995231628418,
+    "guide_excess": 416.00000858306885,
+    "barrel_y": 639.9999856948853,
+    "max_fixed_matrix_change": 0.0
+  }
+]
